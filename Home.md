@@ -1,4 +1,6 @@
 # Beginner-Friendly DevOps Project Explanation
+![a6480ced-b8d6-4cf7-a051-7392d25289b5](https://github.com/user-attachments/assets/329a2b08-c699-4537-83b4-eea8d91c924b)
+
 ### Goal:
 To build a simple web app, deploy it in the cloud, and monitor it in real-time using DevOps tools.
 
